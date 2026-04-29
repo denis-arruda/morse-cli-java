@@ -77,3 +77,5 @@ Observações
 
 - Nenhuma etapa de build ou empacotamento é necessária; o script de arquivo único é executado diretamente.
 - O mapeamento cobre letras, dígitos e pontuação comum; fique à vontade para estender o mapa no arquivo fonte.
+
+Artigo: https://dev.to/denisarruda/criando-um-cli-de-codigo-morse-com-java-moderno-3h5
