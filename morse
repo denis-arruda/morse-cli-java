@@ -3,10 +3,10 @@
 void main(String... args) {
     var input = String.join(" ", args).trim();
     if (input.isEmpty()) {
-        System.out.println();
+        IO.println("");
         return;
     }
-    System.out.println(toMorse(input));
+    IO.println(toMorse(input));
 }
 
 static String toMorse(String text) {
